@@ -36,16 +36,16 @@ class CalculatorTest {
 
     @Test
     void solver1() {
-        assertEquals(8, calculator.solver());
+        assertEquals(8, calculator.solver1());
     }
   
     @Test
     void solver2() {
-        assertEquals(28, calculator.solver());
+        assertEquals(28, calculator.solver2());
     }
   
     @Test
     void solver3() {
-        assertEquals(21, calculator.solver());
+        assertEquals(21, calculator.solver3());
     }
 }
